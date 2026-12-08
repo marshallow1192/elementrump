@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#182d46">
+    <title>えれめんトランプ｜元素と素粒子で遊ぶカードゲーム</title>
+    <meta name="description" content="元素の図を見て、はじめての一手を体験。えれめんトランプのカードと、ゲーム「えれめんと」の遊び方を紹介します。">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <script src="home.js" defer></script></head>
+  <body><a href="#main" class="skip">本文へ移動</a>
+    <header class="mast">
+      <div class="wrap mast-in"><a class="brand" href="#top"><img src="favicon.svg" width="33" height="36" alt="">えれめんトランプ</a>
+        <nav aria-label="メインメニュー"><a class="nav-intro" href="#product">基本情報</a><a href="#cards">カード見本</a><a href="#play">あそびかた</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section id="top" class="hero" aria-labelledby="hero-title">
+        <div class="wrap hero-in">
+          <div class="hero-copy">
+            <p class="category"><i></i><ruby>元素<rt>げんそ</rt></ruby>と<ruby>素粒子<rt>そりゅうし</rt></ruby>のカードゲーム</p>
+            <h1 id="hero-title">えれめん<br><span>トランプ</span>
+            </h1>
+            <p class="lead">手札の中から、同じなかまを見つけよう。<br>カードを順番に出して、手札を最初になくした人の勝ち。</p>
+            <div class="actions"><a class="primary" href="#play"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5c3-1 6-1 9 1 3-2 6-2 9-1v13c-3-1-6-1-9 1-3-2-6-2-9-1zM12 7v12"/></svg> あそびかたを見る <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a class="secondary" href="#cards">カード見本へ <span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
+          <div class="showcase" role="img" aria-label="ナトリウム、マグネシウム、カリウムを描いたサイト用の説明図">
+            <div class="orbit orbit-one">
+            </div>
+            <div class="orbit orbit-two">
+            </div>
+            <div class="glint g1">
+            </div>
+            <div class="glint g2">
+            </div>
+            <div class="fan"><img class="fan-back" src="assets/sodium.svg" alt="" width="240" height="336"><img class="fan-middle" src="assets/magnesium.svg" alt="" width="240" height="336"><img class="fan-front" src="assets/potassium.svg" alt="" width="240" height="336" fetchpriority="high">
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="gallery wrap" id="cards" aria-labelledby="cards-title">
+        <div class="section-head">
+          <div>
+            <p class="overline"><i></i>CARD COLLECTION</p>
+            <h2 id="cards-title">カード見本</h2>
+            <p class="intro">元素記号と身近なものを見比べよう。図を選ぶと拡大できます。</p>
+          </div>
+          <div class="arrows" hidden><button id="prev" aria-label="前のカードを表示">←</button><button id="next" aria-label="次のカードを表示">→</button>
+          </div>
+        </div>
+        <ul class="shelf" aria-label="元素のカード見本" tabindex="0">
+          <li class="sample sample-0" data-type="元素"><a href="assets/sodium.svg" data-card data-note="食塩に含まれる元素。周期表では第1族・第3周期にあります。" aria-label="ナトリウムのカードを拡大">
+            <div class="specimen"><span class="notation" aria-hidden="true">Na</span><img src="assets/sodium.svg" alt="ナトリウムの説明図" width="240" height="336" loading="lazy" decoding="async">
+            </div>
+            <div class="caption">
+              <div><small>元素 · 原子番号 11</small>
+                <h3>ナトリウム</h3>
+              </div><span class="open-card" aria-hidden="true">↗</span>
+            </div></a>
+          </li>
+          <li class="sample sample-1" data-type="元素"><a href="assets/magnesium.svg" data-card data-note="植物の葉緑素に含まれる元素。ナトリウムと同じ第3周期です。" aria-label="マグネシウムのカードを拡大">
+            <div class="specimen"><span class="notation" aria-hidden="true">Mg</span><img src="assets/magnesium.svg" alt="マグネシウムの説明図" width="240" height="336" loading="lazy" decoding="async">
+            </div>
+            <div class="caption">
+              <div><small>元素 · 原子番号 12</small>
+                <h3>マグネシウム</h3>
+              </div><span class="open-card" aria-hidden="true">↗</span>
+            </div></a>
+          </li>
+          <li class="sample sample-2" data-type="元素"><a href="assets/potassium.svg" data-card data-note="植物が育つのに必要な元素のひとつ。ナトリウムと同じ第1族です。" aria-label="カリウムのカードを拡大">
+            <div class="specimen"><span class="notation" aria-hidden="true">K</span><img src="assets/potassium.svg" alt="カリウムの説明図" width="240" height="336" loading="lazy" decoding="async">
+            </div>
+            <div class="caption">
+              <div><small>元素 · 原子番号 19</small>
+                <h3>カリウム</h3>
+              </div><span class="open-card" aria-hidden="true">↗</span>
+            </div></a>
+          </li>
+          <li class="sample sample-3" data-type="元素"><a href="assets/helium.svg" data-card data-note="空気より軽い気体。周期表ではいちばん右の列にあります。" aria-label="ヘリウムのカードを拡大">
+            <div class="specimen"><span class="notation" aria-hidden="true">He</span><img src="assets/helium.svg" alt="ヘリウムの説明図" width="240" height="336" loading="lazy" decoding="async">
+            </div>
+            <div class="caption">
+              <div><small>元素 · 原子番号 2</small>
+                <h3>ヘリウム</h3>
+              </div><span class="open-card" aria-hidden="true">↗</span>
+            </div></a>
+          </li>
+          <li class="sample sample-4" data-type="元素"><a href="assets/iron.svg" data-card data-note="船や橋などに使われる金属。元素記号はFeです。" aria-label="鉄のカードを拡大">
+            <div class="specimen"><span class="notation" aria-hidden="true">Fe</span><img src="assets/iron.svg" alt="鉄の説明図" width="240" height="336" loading="lazy" decoding="async">
+            </div>
+            <div class="caption">
+              <div><small>元素 · 原子番号 26</small>
+                <h3>鉄</h3>
+              </div><span class="open-card" aria-hidden="true">↗</span>
+            </div></a>
+          </li>
+        </ul>
+      </section>
+      <section id="play" class="play">
+        <div class="wrap">
+          <p class="overline"><i></i>HOW TO PLAY</p>
+          <h2>はじめての一手</h2>
+          <p class="intro">市販2.0の遊び「えれめんと」では、みんなに7枚ずつ配ります。順番にカードを出して、手札を最初になくした人の勝ちです。</p>
+          <div class="tabletop">
+            <div class="field"><span>場のカード</span><img src="assets/sodium.svg" loading="lazy" width="240" height="336" alt="ナトリウム Na">
+            </div>
+            <div class="exercise">
+              <h3>Na（ナトリウム）の上に、どれを出せる？</h3>
+              <p>手札を1枚選んでみよう。出せるカードは2枚あるよ。</p>
+              <div class="choices" hidden><button type="button" data-choice="K" disabled><b>K</b><span>カリウム</span></button><button type="button" data-choice="Mg" disabled><b>Mg</b><span>マグネシウム</span></button><button type="button" data-choice="Fe" disabled><b>Fe</b><span>鉄</span></button>
+              </div>
+              <p class="result" id="answer" aria-live="polite">
+              </p><noscript>
+              <p>KはNaと同じ縦の列、Mgは同じ横の段なので出せます。Feはこの場面では出せません。</p></noscript>
+            </div>
+          </div>
+          <details class="guide">
+            <summary>はじめる前に：札の置き方と、あがり方</summary>
+            <ol>
+              <li>ひとりに7枚ずつ配ります。自分が持っている札が「手札（てふだ）」です。</li>
+              <li>残りを裏向きに積んだら「山札（やまふだ）」のできあがり。一番上をめくり、元素が出るまでめくります。中央に置いた表向きの札が「場札（ばふだ）」です。</li>
+              <li>場札に合う札を選んで出します。山から1枚引くこともでき、引いた札が合えばすぐに出せます。</li>
+              <li>残りが1枚になったら「エレメント！」。最後は元素の札であがりましょう。</li>
+            </ol>
+          </details>
+          <a class="rule-link" href="https://www.kagakudojin.co.jp/files/99994/2017element.pdf"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5c3-1 6-1 9 1 3-2 6-2 9-1v13c-3-1-6-1-9 1-3-2-6-2-9-1zM12 7v12"/></svg> 市販2.0のルールブック（化学同人・PDF） <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6m-9 0h9v9"/></svg></a>
+        </div>
+      </section>
+      <section class="wrap product" id="product" aria-labelledby="product-name">
+        <p class="overline"><i></i>GAME DETAILS</p>
+        <h2 id="product-name">ゲームの基本情報</h2>
+        <dl>
+          <div>
+            <dt>遊び方</dt>
+            <dd>えれめんと（市販2.0）</dd>
+          </div>
+          <div>
+            <dt>遊ぶ人数</dt>
+            <dd>2〜10人</dd>
+          </div>
+          <div>
+            <dt>最初に使う札</dt>
+            <dd>元素118枚とフェルミオン24枚</dd>
+          </div>
+          <div>
+            <dt>用意するもの</dt>
+            <dd>点数を書く紙とえんぴつ</dd>
+          </div>
+        </dl>
+        <p>このページのカード見本は、遊び方を説明するために描いた図です。</p>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap"><a class="brand" href="#top"><img src="favicon.svg" width="26" height="30" alt="">えれめんトランプ</a><a href="#top">ページの先頭へ ↑</a>
+      </div>
+    </footer>
+    <dialog id="card-view" aria-labelledby="dialog-title"><button class="close" aria-label="閉じる" autofocus>×</button>
+      <div class="detail"><img id="zoom" alt="" width="240" height="336">
+        <div>
+          <p class="overline">CARD COLLECTION</p>
+          <h2 id="dialog-title">
+          </h2>
+          <p id="card-note">
+          </p>
+        </div>
+      </div>
+    </dialog></body></html>
