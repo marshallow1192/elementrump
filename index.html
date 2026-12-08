@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="theme-color" content="#182d46">
     <title>えれめんトランプ｜元素と素粒子で遊ぶカードゲーム</title>
-    <meta name="description" content="元素の図を見て、はじめての一手を体験。えれめんトランプのカードと、ゲーム「えれめんと」の遊び方を紹介します。">
+    <meta name="description" content="実物のカードを見て、はじめての一手を体験。えれめんトランプのカードと、ゲーム「えれめんと」の遊び方を紹介します。">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="style.css">
     <script src="home.js" defer></script></head>
@@ -27,7 +27,7 @@
             <div class="actions"><a class="primary" href="#play"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5c3-1 6-1 9 1 3-2 6-2 9-1v13c-3-1-6-1-9 1-3-2-6-2-9-1zM12 7v12"/></svg> あそびかたを見る <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a class="secondary" href="#cards">カード見本へ <span aria-hidden="true">↓</span></a>
             </div>
           </div>
-          <div class="showcase" role="img" aria-label="ナトリウム、マグネシウム、カリウムを描いたサイト用の説明図">
+          <div class="showcase" role="img" aria-label="ナトリウム、マグネシウム、カリウムの実物カード">
             <div class="orbit orbit-one">
             </div>
             <div class="orbit orbit-two">
@@ -36,7 +36,7 @@
             </div>
             <div class="glint g2">
             </div>
-            <div class="fan"><img class="fan-back" src="assets/sodium.svg" alt="" width="240" height="336"><img class="fan-middle" src="assets/magnesium.svg" alt="" width="240" height="336"><img class="fan-front" src="assets/potassium.svg" alt="" width="240" height="336" fetchpriority="high">
+            <div class="fan"><img class="fan-back" src="assets/cards/sodium.webp" alt="" width="600" height="918"><img class="fan-middle" src="assets/cards/magnesium.webp" alt="" width="600" height="918"><img class="fan-front" src="assets/cards/potassium.webp" alt="" width="600" height="918" fetchpriority="high">
             </div>
           </div>
         </div>
@@ -46,14 +46,14 @@
           <div>
             <p class="overline"><i></i>CARD COLLECTION</p>
             <h2 id="cards-title">カード見本</h2>
-            <p class="intro">元素記号と身近なものを見比べよう。図を選ぶと拡大できます。</p>
+            <p class="intro">元素と素粒子の実物カードを見てみよう。気になる1枚を選ぶと、大きく見られるよ。</p>
           </div>
           <div class="arrows" hidden><button id="prev" aria-label="前のカードを表示">←</button><button id="next" aria-label="次のカードを表示">→</button>
           </div>
         </div>
-        <ul class="shelf" aria-label="元素のカード見本" tabindex="0">
-          <li class="sample sample-0" data-type="元素"><a href="assets/sodium.svg" data-card data-note="食塩に含まれる元素。周期表では第1族・第3周期にあります。" aria-label="ナトリウムのカードを拡大">
-            <div class="specimen"><span class="notation" aria-hidden="true">Na</span><img src="assets/sodium.svg" alt="ナトリウムの説明図" width="240" height="336" loading="lazy" decoding="async">
+        <ul class="shelf" aria-label="元素と素粒子のカード見本" tabindex="0">
+          <li class="sample sample-0" data-type="元素"><a href="assets/cards/sodium.webp" data-card data-note="食塩に含まれる元素。周期表では第1族・第3周期にあります。" aria-label="ナトリウムのカードを拡大">
+            <div class="specimen"><span class="notation" aria-hidden="true">Na</span><img src="assets/cards/sodium.webp" alt="ナトリウムの実物カード" width="600" height="918" loading="lazy" decoding="async">
             </div>
             <div class="caption">
               <div><small>元素 · 原子番号 11</small>
@@ -61,8 +61,8 @@
               </div><span class="open-card" aria-hidden="true">↗</span>
             </div></a>
           </li>
-          <li class="sample sample-1" data-type="元素"><a href="assets/magnesium.svg" data-card data-note="植物の葉緑素に含まれる元素。ナトリウムと同じ第3周期です。" aria-label="マグネシウムのカードを拡大">
-            <div class="specimen"><span class="notation" aria-hidden="true">Mg</span><img src="assets/magnesium.svg" alt="マグネシウムの説明図" width="240" height="336" loading="lazy" decoding="async">
+          <li class="sample sample-1" data-type="元素"><a href="assets/cards/magnesium.webp" data-card data-note="植物の葉緑素に含まれる元素。ナトリウムと同じ第3周期です。" aria-label="マグネシウムのカードを拡大">
+            <div class="specimen"><span class="notation" aria-hidden="true">Mg</span><img src="assets/cards/magnesium.webp" alt="マグネシウムの実物カード" width="600" height="918" loading="lazy" decoding="async">
             </div>
             <div class="caption">
               <div><small>元素 · 原子番号 12</small>
@@ -70,8 +70,8 @@
               </div><span class="open-card" aria-hidden="true">↗</span>
             </div></a>
           </li>
-          <li class="sample sample-2" data-type="元素"><a href="assets/potassium.svg" data-card data-note="植物が育つのに必要な元素のひとつ。ナトリウムと同じ第1族です。" aria-label="カリウムのカードを拡大">
-            <div class="specimen"><span class="notation" aria-hidden="true">K</span><img src="assets/potassium.svg" alt="カリウムの説明図" width="240" height="336" loading="lazy" decoding="async">
+          <li class="sample sample-2" data-type="元素"><a href="assets/cards/potassium.webp" data-card data-note="植物が育つのに必要な元素のひとつ。ナトリウムと同じ第1族です。" aria-label="カリウムのカードを拡大">
+            <div class="specimen"><span class="notation" aria-hidden="true">K</span><img src="assets/cards/potassium.webp" alt="カリウムの実物カード" width="600" height="918" loading="lazy" decoding="async">
             </div>
             <div class="caption">
               <div><small>元素 · 原子番号 19</small>
@@ -79,8 +79,8 @@
               </div><span class="open-card" aria-hidden="true">↗</span>
             </div></a>
           </li>
-          <li class="sample sample-3" data-type="元素"><a href="assets/helium.svg" data-card data-note="空気より軽い気体。周期表ではいちばん右の列にあります。" aria-label="ヘリウムのカードを拡大">
-            <div class="specimen"><span class="notation" aria-hidden="true">He</span><img src="assets/helium.svg" alt="ヘリウムの説明図" width="240" height="336" loading="lazy" decoding="async">
+          <li class="sample sample-3" data-type="元素"><a href="assets/cards/helium.webp" data-card data-note="空気より軽い気体。周期表ではいちばん右の列にあります。" aria-label="ヘリウムのカードを拡大">
+            <div class="specimen"><span class="notation" aria-hidden="true">He</span><img src="assets/cards/helium.webp" alt="ヘリウムの実物カード" width="600" height="918" loading="lazy" decoding="async">
             </div>
             <div class="caption">
               <div><small>元素 · 原子番号 2</small>
@@ -88,8 +88,8 @@
               </div><span class="open-card" aria-hidden="true">↗</span>
             </div></a>
           </li>
-          <li class="sample sample-4" data-type="元素"><a href="assets/iron.svg" data-card data-note="船や橋などに使われる金属。元素記号はFeです。" aria-label="鉄のカードを拡大">
-            <div class="specimen"><span class="notation" aria-hidden="true">Fe</span><img src="assets/iron.svg" alt="鉄の説明図" width="240" height="336" loading="lazy" decoding="async">
+          <li class="sample sample-4" data-type="元素"><a href="assets/cards/iron.webp" data-card data-note="船や橋などに使われる金属。元素記号はFeです。" aria-label="鉄のカードを拡大">
+            <div class="specimen"><span class="notation" aria-hidden="true">Fe</span><img src="assets/cards/iron.webp" alt="鉄の実物カード" width="600" height="918" loading="lazy" decoding="async">
             </div>
             <div class="caption">
               <div><small>元素 · 原子番号 26</small>
@@ -97,35 +97,87 @@
               </div><span class="open-card" aria-hidden="true">↗</span>
             </div></a>
           </li>
+          <li class="sample sample-4"><a href="assets/cards/electron-antineutrino.webp" data-card data-note="次の人を1人飛ばす札。右上に Skip と書いてあります。" aria-label="反電子ニュートリノのカードを拡大">
+            <div class="specimen"><span class="notation" aria-hidden="true">ν̄ₑ</span><img src="assets/cards/electron-antineutrino.webp" width="600" height="918" loading="lazy" alt="反電子ニュートリノの実物カード"></div>
+            <div class="caption"><div><small>フェルミオン · Skip</small><h3>反電子ニュートリノ</h3></div><span class="open-card" aria-hidden="true">↗</span></div>
+          </a></li>
+          <li class="sample sample-1"><a href="assets/cards/electron.webp" data-card data-note="順番を逆向きにする札。右上の Reverse が目印です。" aria-label="電子のカードを拡大">
+            <div class="specimen"><span class="notation" aria-hidden="true">e⁻</span><img src="assets/cards/electron.webp" width="600" height="918" loading="lazy" alt="電子の実物カード"></div>
+            <div class="caption"><div><small>フェルミオン · Reverse</small><h3>電子</h3></div><span class="open-card" aria-hidden="true">↗</span></div>
+          </a></li>
+          <li class="sample sample-0"><a href="assets/cards/up-quark.webp" data-card data-note="次の人に2枚引いてもらうクォーク。同じ世代のクォークで重ね返せます。" aria-label="アップクォークのカードを拡大">
+            <div class="specimen"><span class="notation" aria-hidden="true">u</span><img src="assets/cards/up-quark.webp" width="600" height="918" loading="lazy" alt="アップクォークの実物カード"></div>
+            <div class="caption"><div><small>フェルミオン · ＋2</small><h3>アップクォーク</h3></div><span class="open-card" aria-hidden="true">↗</span></div>
+          </a></li>
         </ul>
       </section>
       <section id="play" class="play">
         <div class="wrap">
           <p class="overline"><i></i>HOW TO PLAY</p>
-          <h2>はじめての一手</h2>
-          <p class="intro">市販2.0の遊び「えれめんと」では、みんなに7枚ずつ配ります。順番にカードを出して、手札を最初になくした人の勝ちです。</p>
-          <div class="tabletop">
-            <div class="field"><span>場のカード</span><img src="assets/sodium.svg" loading="lazy" width="240" height="336" alt="ナトリウム Na">
+<h2>「えれめんと」のあそびかた</h2>
+          <p class="intro">手札をいちばん早く使い切った人が勝ち。まずは場にある札と、自分の札を見くらべてみよう。</p>
+          <nav class="rule-nav" aria-label="遊び方の目次"><a href="#setup">準備</a><a href="#single">1枚出す</a><a href="#multi">まとめて出す</a><a href="#particles">星の札の効果</a><a href="#finish">あがりと得点</a></nav>
+          <section class="chapter" id="setup"><h3>テーブルの準備をしよう</h3>
+            <div class="setup-layout"><figure class="deck-photo"><img src="assets/cards/card-back.webp" width="600" height="918" loading="lazy" alt="山札はこの面を上にする"><figcaption>裏向きの山札</figcaption></figure>
+            <ol><li>元素の札118枚と、フェルミオンと書かれた素粒子の札24枚をまぜよう。2〜10人で遊べるよ。点数を書く紙とえんぴつも用意しよう。</li>
+            <li>ひとりに7枚ずつ配るよ。これが自分だけに見える「<ruby>手札<rt>てふだ</rt></ruby>」。残りは裏向きに積んで「<ruby>山札<rt>やまふだ</rt></ruby>」にしよう。</li>
+            <li>山の上から1枚めくろう。素粒子が出たら、元素が出るまでめくってね。中央で表を向いたその元素が、最初の「<ruby>場札<rt>ばふだ</rt></ruby>」だよ。</li></ol></div></section>
+          <section class="chapter" id="single"><h3>元素を1枚出すには？</h3>
+            <p>場札と手札に、次の6つのうち<strong>ひとつでも</strong>合うところがあれば出せるよ。カードの中央のアルファベットが「<ruby>元素記号<rt>げんそきごう</rt></ruby>」。左上のギザギザの数字は「族」、その下の五角形の数字は「周期」だよ。</p>
+            <p class="figure-key">左が場札、右が出せる手札。「模式図」と書いた札は、記号や色を読むための仮のイラストだよ。</p><div class="matches"><article class="match"><h4>同じ<ruby>族<rt>ぞく</rt></ruby></h4>
+                <div class="pair"><figure class="rule-card"><img src="assets/cards/sodium.webp" width="600" height="918" loading="lazy" alt=""><figcaption>ナトリウム <b>Na</b></figcaption></figure><span aria-label="から">→</span><figure class="rule-card"><img src="assets/cards/potassium.webp" width="600" height="918" loading="lazy" alt=""><figcaption>カリウム <b>K</b></figcaption></figure></div>
+                <p>周期表で同じたての列。どちらの札もギザギザの中が「1」だよ。</p></article>
+<article class="match"><h4>同じ<ruby>周期<rt>しゅうき</rt></ruby></h4>
+                <div class="pair"><figure class="rule-card"><img src="assets/cards/sodium.webp" width="600" height="918" loading="lazy" alt=""><figcaption>ナトリウム <b>Na</b></figcaption></figure><span aria-label="から">→</span><figure class="rule-card"><img src="assets/cards/magnesium.webp" width="600" height="918" loading="lazy" alt=""><figcaption>マグネシウム <b>Mg</b></figcaption></figure></div>
+                <p>周期表で同じよこの段。五角形の中が、どちらも「3」。</p></article>
+<article class="match"><h4>記号がどちらも1文字</h4>
+                <div class="pair"><figure class="rule-card"><img src="assets/cards/potassium.webp" width="600" height="918" loading="lazy" alt=""><figcaption>カリウム <b>K</b></figcaption></figure><span aria-label="から">→</span><figure class="rule-card"><span class="model-card solid" aria-hidden="true"><small>模式図</small><strong>C</strong><small>No. 6</small></span><figcaption>炭素 <b>C</b></figcaption></figure></div>
+                <p>KとCは、どちらもアルファベットがひとつ。文字がちがっても出せるよ。</p></article>
+<article class="match"><h4>記号の最初の文字が同じ</h4>
+                <div class="pair"><figure class="rule-card"><img src="assets/cards/sodium.webp" width="600" height="918" loading="lazy" alt=""><figcaption>ナトリウム <b>Na</b></figcaption></figure><span aria-label="から">→</span><figure class="rule-card"><span class="model-card gas" aria-hidden="true"><small>模式図</small><strong>Ne</strong><small>No. 10</small></span><figcaption>ネオン <b>Ne</b></figcaption></figure></div>
+                <p>NaとNeは、どちらもNで始まるよ。2文字目はちがっても大丈夫。</p></article>
+<article class="match"><h4>どちらも<ruby>気体<rt>きたい</rt></ruby></h4>
+                <div class="pair"><figure class="rule-card"><img src="assets/cards/helium.webp" width="600" height="918" loading="lazy" alt=""><figcaption>ヘリウム <b>He</b></figcaption></figure><span aria-label="から">→</span><figure class="rule-card"><span class="model-card gas" aria-hidden="true"><small>模式図</small><strong>O</strong><small>No. 8</small></span><figcaption>酸素 <b>O</b></figcaption></figure></div>
+                <p>室温で気体の元素どうし。実物の札では、記号のまわりが黄色だよ。</p></article>
+<article class="match"><h4>どちらも<ruby>液体<rt>えきたい</rt></ruby></h4>
+                <div class="pair"><figure class="rule-card"><span class="model-card liquid" aria-hidden="true"><small>模式図</small><strong>Br</strong><small>No. 35</small></span><figcaption>臭素 <b>Br</b></figcaption></figure><span aria-label="から">→</span><figure class="rule-card"><span class="model-card liquid" aria-hidden="true"><small>模式図</small><strong>Hg</strong><small>No. 80</small></span><figcaption>水銀 <b>Hg</b></figcaption></figure></div>
+                <p>室温で液体の臭素と水銀。実物の札では、記号のまわりが水色だよ。</p></article></div><p class="rule-tip"><strong>出せる札が見つからないとき</strong>　山札から1枚引こう。引いた札が合えばその場で出せるよ。手札に出せる札があっても、出さずに1枚引くことを選べるよ。</p>          <div class="tabletop">
+            <div class="field"><span>場のカード</span><img src="assets/cards/sodium.webp" loading="lazy" width="600" height="918" alt="ナトリウム Na">
             </div>
             <div class="exercise">
               <h3>Na（ナトリウム）の上に、どれを出せる？</h3>
               <p>手札を1枚選んでみよう。出せるカードは2枚あるよ。</p>
-              <div class="choices" hidden><button type="button" data-choice="K" disabled><b>K</b><span>カリウム</span></button><button type="button" data-choice="Mg" disabled><b>Mg</b><span>マグネシウム</span></button><button type="button" data-choice="Fe" disabled><b>Fe</b><span>鉄</span></button>
+              <div class="choices" hidden><button type="button" data-choice="K" disabled><img src="assets/cards/potassium.webp" width="600" height="918" loading="lazy" alt=""><b>K</b><span>カリウム</span></button><button type="button" data-choice="Mg" disabled><img src="assets/cards/magnesium.webp" width="600" height="918" loading="lazy" alt=""><b>Mg</b><span>マグネシウム</span></button><button type="button" data-choice="Fe" disabled><img src="assets/cards/iron.webp" width="600" height="918" loading="lazy" alt=""><b>Fe</b><span>鉄</span></button>
               </div>
               <p class="result" id="answer" aria-live="polite">
               </p><noscript>
               <p>KはNaと同じ縦の列、Mgは同じ横の段なので出せます。Feはこの場面では出せません。</p></noscript>
             </div>
           </div>
-          <details class="guide">
-            <summary>はじめる前に：札の置き方と、あがり方</summary>
-            <ol>
-              <li>ひとりに7枚ずつ配ります。自分が持っている札が「手札（てふだ）」です。</li>
-              <li>残りを裏向きに積んだら「山札（やまふだ）」のできあがり。一番上をめくり、元素が出るまでめくります。中央に置いた表向きの札が「場札（ばふだ）」です。</li>
-              <li>場札に合う札を選んで出します。山から1枚引くこともでき、引いた札が合えばすぐに出せます。</li>
-              <li>残りが1枚になったら「エレメント！」。最後は元素の札であがりましょう。</li>
-            </ol>
-          </details>
+</section>
+          <section class="chapter" id="multi"><h3>元素をまとめて出すには？</h3>
+            <p>まず、<strong>場札に出せる1枚を下に</strong>置こう。その上に、次のどれかひとつの条件でひと組になる手札を重ねるよ。条件が続けば枚数に上限はないよ。いちばん上の札が次の場札になるよ。</p>
+            <div class="rules-table"><table><caption>手札どうしを組にする4つの方法</caption><thead><tr><th scope="col">手札の共通点</th><th scope="col">下から重ねる例</th></tr></thead><tbody>
+            <tr><th scope="row">同じ族で、周期が続く</th><td><b>Na → K</b><br>どちらも1族。第3、第4周期と段が続くよ。</td></tr>
+            <tr><th scope="row">原子番号が続く</th><td><b>Na → Mg → Al</b><br>11、12、13と、番号がひとつずつ続くよ。</td></tr>
+            <tr><th scope="row">記号の頭文字が同じ</th><td><b>Na → Ne</b><br>どちらもNから始まるよ。</td></tr>
+            <tr><th scope="row">記号がすべて1文字</th><td><b>K → C</b><br>どちらも1文字だね。</td></tr>
+            </tbody></table></div>
+            <div class="worked"><div><h4>置く順番も大事！</h4><p>場札がNaなら、Kを先に置いて、その上にCを重ねられるよ。KはNaと同じ族で、手札のK・Cはどちらも1文字。逆にCを先にすると、CはNaに合わないよ。</p></div>
+            <div class="sequence"><figure class="rule-card"><img src="assets/cards/sodium.webp" width="600" height="918" loading="lazy" alt=""><figcaption>ナトリウム <b>Na</b></figcaption></figure><span>→</span><figure class="rule-card"><img src="assets/cards/potassium.webp" width="600" height="918" loading="lazy" alt=""><figcaption>カリウム <b>K</b></figcaption></figure><span>→</span><figure class="rule-card"><span class="model-card solid" aria-hidden="true"><small>模式図</small><strong>C</strong><small>No. 6</small></span><figcaption>炭素 <b>C</b></figcaption></figure></div></div>
+            <p class="rule-tip">「同じ周期」や「どちらも気体」は1枚を場に出すときの条件。手札をまとめるときは、上の4つから選ぼう。</p></section>
+          <section class="chapter" id="particles"><h3>星の札で、順番や引く枚数が変わる</h3>
+            <p>「フェルミオン」と書かれた<ruby>素粒子<rt>そりゅうし</rt></ruby>の札は、<strong>星の色</strong>を見て1枚ずつ出すよ。場の元素によって、出せる札の「<ruby>世代<rt>せだい</rt></ruby>」が決まるよ。</p>
+            <dl class="generations"><div><dt>金属元素</dt><dd>第一世代（例：鉄の上）</dd></div><div><dt>非金属元素</dt><dd>第二世代（例：ヘリウムの上）</dd></div><div><dt>ランタノイド・アクチノイド</dt><dd>第三世代（例：ウランの上）</dd></div></dl>
+            <p>ランタノイドとアクチノイドは金属のなかまだけれど、ゲームでは第三世代と組にするよ。効果を使ったあと、次に札を出す人は、場のフェルミオンと<strong>同じ星の色</strong>の札を選べるよ。</p>
+            <div class="effects"><article class="effect"><img src="assets/cards/electron-antineutrino.webp" width="600" height="918" loading="lazy" alt="反電子ニュートリノのカード。右上にSkip"><div><p class="effect-label">Skip</p><h4>ひとり飛ばす</h4><p>次の人の番を飛ばすよ。あお→みどり→ももの順なら、あおが出した次は、ももの番。</p></div></article><article class="effect"><img src="assets/cards/electron.webp" width="600" height="918" loading="lazy" alt="電子のカード。右上にReverse"><div><p class="effect-label">Reverse</p><h4>逆回りにする</h4><p>順番が反対向きになるよ。2人で遊ぶときはスキップと同じ。出した人にもう一度、番がくるよ。</p></div></article><article class="effect"><img src="assets/cards/up-quark.webp" width="600" height="918" loading="lazy" alt="アップクォークのカード。右上に＋2"><div><p class="effect-label">＋2</p><h4>次の人が2枚引く</h4><p>次の人は山札から2枚引くよ。ただし、同じ世代のクォークの＋2を持っていれば、代わりに1枚重ねて次の人に渡せるよ。</p></div></article></div><p class="rule-tip"><strong>＋2を重ねたら？</strong>　第一世代の＋2に、次の人が第一世代の＋2を重ねると、その次の人が引く枚数は4枚。さらに同じ世代を重ねれば6枚だよ。ちがう世代の＋2では重ね返せないよ。</p></section>
+          <section class="chapter" id="finish"><h3>「エレメント！」と言ってあがろう</h3>
+            <ol><li><strong>手札が残り1枚になったら</strong>「エレメント！」と言おう。言い忘れを指摘されたら山札から2枚引くよ。次の人が札を出すまでに誰も気づかなければ、その罰はなくなるよ。</li>
+            <li><strong>最後は元素であがろう。</strong>最初に手札を使い切った人がその回の勝者。条件に合う元素なら、まとめて出してあがってもいいよ。フェルミオンを最後の1枚に残すと、その札ではあがれないよ。</li>
+            <li><strong>5回の合計点で勝負。</strong>ほかの人の残った手札を数えて、勝者に足すよ。元素は1枚10点、素粒子は1枚50点。残りが合わせて元素2枚と素粒子1枚なら、勝者は70点！</li></ol>
+            <details class="guide"><summary>山札がなくなったら？</summary><p>場のいちばん上の1枚を残して、その下の札をまぜよう。裏向きに積めば新しい山札のできあがり。</p></details>
+            <details class="guide"><summary>だれも出せずに順番が一周したら？</summary><p>山札を1枚めくって、新しい場札にしよう。</p></details>
+            <a href="#play" class="toc-back">遊び方の目次へ戻る ↑</a></section>
           <a class="rule-link" href="https://www.kagakudojin.co.jp/files/99994/2017element.pdf"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5c3-1 6-1 9 1 3-2 6-2 9-1v13c-3-1-6-1-9 1-3-2-6-2-9-1zM12 7v12"/></svg> 市販2.0のルールブック（化学同人・PDF） <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6m-9 0h9v9"/></svg></a>
         </div>
       </section>
@@ -150,7 +202,7 @@
             <dd>点数を書く紙とえんぴつ</dd>
           </div>
         </dl>
-        <p>このページのカード見本は、遊び方を説明するために描いた図です。</p>
+
       </section>
     </main>
     <footer>
@@ -158,7 +210,7 @@
       </div>
     </footer>
     <dialog id="card-view" aria-labelledby="dialog-title"><button class="close" aria-label="閉じる" autofocus>×</button>
-      <div class="detail"><img id="zoom" alt="" width="240" height="336">
+      <div class="detail"><img id="zoom" alt="" width="600" height="918">
         <div>
           <p class="overline">CARD COLLECTION</p>
           <h2 id="dialog-title">

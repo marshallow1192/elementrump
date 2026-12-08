@@ -25,7 +25,7 @@ for (const link of document.querySelectorAll('[data-card]')) {
     const name = link.querySelector('h3').textContent;
     const zoom = dialog.querySelector('#zoom');
     zoom.src = link.href;
-    zoom.alt = name + 'の説明図';
+    zoom.alt = name + 'の実物カード';
     dialog.querySelector('#dialog-title').textContent = name;
     dialog.querySelector('#card-note').textContent = link.dataset.note;
     dialog.showModal();
