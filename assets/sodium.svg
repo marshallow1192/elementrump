@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 336" width="240" height="336" role="img" aria-labelledby="title">
+  <title id="title">ナトリウムの説明図。原子番号11、第1族、第3周期。</title>
+  <rect x="1" y="1" width="238" height="334" rx="15" fill="#faf6e9" stroke="#d8d2b8" stroke-width="2"/>
+  <rect x="11" y="11" width="218" height="256" rx="8" fill="#d3e8ef"/>
+  <path d="M24 47h191" stroke="#25748d" opacity=".48"/>
+  <g font-family="Arial,sans-serif" fill="#203345"><text x="24" y="36" font-size="15" font-weight="700">11</text><text x="215" y="34" font-size="10" letter-spacing="1.8" text-anchor="end">SODIUM</text>
+  <text x="23" y="140" font-family="Georgia,serif" font-size="91" letter-spacing="-5">Na</text></g>
+  <g stroke="#1e495d" stroke-width="3" stroke-linejoin="round"><path fill="#f6fbfc" d="m57 187 52-23 49 21-52 24z"/><path fill="#78abc0" d="m106 209 52-24v59l-52 25z"/><path fill="#badde9" d="m57 187 49 22v60l-49-24z"/><path fill="#fff" d="m137 154 34-16 34 16-33 17z"/><path fill="#76aac0" d="m172 171 33-17v37l-33 18z"/><path fill="#badde9" d="m137 154 35 17v38l-35-18z"/></g>
+  <g fill="#203345" font-family="sans-serif"><text x="19" y="296" font-size="18" font-weight="700">ナトリウム</text><text x="20" y="319" font-size="11">第1族　／　第3周期</text></g>
+</svg>
