@@ -894,6 +894,147 @@ dialog::backdrop {
   padding-inline:14px;
 }
 .strategy-notes a { display:inline-block; text-decoration:underline; padding:8px 0; }
+.advanced .boson-example {
+  display:grid;
+  grid-template-columns:auto 1fr;
+  align-items:center;
+  gap:24px;
+  margin-block:20px;
+  padding:20px;
+  background:#edf3ef;
+  border-radius:12px;
+}
+.particle-row,.turn-order,.practice-title,.sum-board,.practice-actions,#fission-hand {
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.particle-row { justify-content:center; font-weight:700; }
+.particle-row figure { margin:0; text-align:center; font-size:14px; }
+.particle-row img { display:block; width:clamp(60px,7vw,95px); height:auto; border-radius:5px; }
+.particle-row figcaption { margin-top:6px; }
+.boson-list { margin:14px 0; }
+.boson-list div {
+  display:grid;
+  grid-template-columns:minmax(9em,22%) 1fr;
+  gap:15px;
+  border-top:1px solid #cbd6cc;
+  padding:12px 0;
+}
+.boson-list dt { font-weight:700; color:#165c50; }
+.boson-list dd { margin:0; }
+.practice {
+  --accent:#ffdb79;
+  background:#18384c;
+  color:#fffdf6;
+  margin:22px 0;
+  padding:clamp(14px,3vw,30px);
+  border-radius:14px;
+  line-height:1.7;
+}
+.practice-title { justify-content:space-between; margin-bottom:8px; }
+.practice-title h4 { font-size:clamp(19px,2.3vw,25px); line-height:1.4; }
+.practice-title span { color:var(--accent); font-size:14px; font-weight:700; white-space:nowrap; }
+.practice .turn-order {
+  list-style:none;
+  justify-content:center;
+  background:#224c5c;
+  margin:14px 0;
+  padding:16px 6px;
+  border-radius:9px;
+  font-weight:bold;
+}
+.practice .turn-order li { display:flex; margin:0; align-items:center; }
+.turn-order li + li::before { content:"→"; margin-right:10px; color:var(--accent); }
+.practice-question { font-size:18px; font-weight:700; }
+#boson-options {
+  display:grid;
+  gap:10px;
+  grid-template-columns:repeat(3,1fr);
+  margin-top:14px;
+}
+.practice button {
+  padding:9px 14px;
+  border:1px solid #8aa7b7;
+  border-radius:8px;
+  background:transparent;
+  min-height:44px;
+  font-weight:700;
+}
+.practice button:focus-visible,.extra-example summary:focus-visible { outline:3px solid #eab636; outline-offset:3px; }
+.practice button:enabled:hover { border-color:var(--accent); box-shadow:0 0 0 2px #fada7e80; }
+.practice button:disabled { opacity:.52; cursor:default; }
+#boson-options button { background:#fffdf4; color:var(--ink); }
+#boson-options .correct { background:#b8f0ce; opacity:1; }
+#boson-options .correct::before { content:"✓ "; }
+.practice-reply { margin-block:14px; color:#ffedb1; min-height:3.4em; }
+.practice-actions { flex-wrap:wrap; font-size:15px; }
+.practice .practice-primary { background:var(--accent); margin-left:auto; color:#142d3c; border-color:var(--accent); }
+.advanced .extra-example { margin:14px 0; border-top:1px solid #cbd6cc; }
+.advanced .extra-example p + p { margin-top:9px; }
+.science-note { font-size:14px; color:#536069; }
+.sum-board {
+  background:#224c5c;
+  margin-top:14px;
+  padding:16px;
+  border-radius:10px;
+  justify-content:center;
+  gap:clamp(12px,4vw,48px);
+  text-align:center;
+}
+.sum-board > div > span,.practice h5 { font-size:14px; font-weight:700; color:#ffedb1; }
+.sum-board > div:last-child { flex:1; max-width:28em; }
+#fission-sum { color:var(--accent); font-size:clamp(18px,2.5vw,26px); font-weight:700; }
+#fission-order { margin-block:7px; }
+.practice h5 { margin:14px 0 8px; text-align:center; }
+.practice h5 span { font-size:12px; font-weight:400; }
+#fission-hand { flex-wrap:wrap; justify-content:center; }
+.practice .number-card {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:space-between;
+  width:clamp(82px,10vw,110px);
+  aspect-ratio:3/4;
+  padding:6px 3px;
+  background:#f7faf2;
+  color:var(--ink);
+  border:2px solid #f7faf2;
+  border-radius:8px;
+  line-height:1.25;
+  font-weight:700;
+}
+.practice .number-card.marked { background:#ffe9b1; border-color:#ffd26e; }
+.number-card > span:first-child { align-self:flex-start; margin-left:4px; font-size:18px; }
+.number-card b { font-size:clamp(26px,3.1vw,36px); }
+.number-card small { font-size:12px; letter-spacing:-.05em; }
+#fission-field { margin:6px auto 0; }
+.number-card .pick-order { min-height:1.3em; font-size:13px; color:#104b3b; }
+.practice .number-card[aria-pressed="true"] {
+  background:#b9f0d9;
+  border-color:#36c093;
+  box-shadow:0 0 0 2px #c1ffea;
+}
+.practice .number-card:disabled { opacity:1; }
+@media(max-width:800px) {
+  .advanced .boson-example { grid-template-columns:1fr; padding:14px; gap:12px; }
+  .boson-list div { grid-template-columns:1fr; gap:3px; }
+  .particle-row { gap:5px; }
+  .particle-row img { width:clamp(48px,16vw,82px); }
+  #boson-options { grid-template-columns:1fr; gap:7px; }
+  .practice { margin-inline:-10px; }
+  .practice .turn-order { gap:4px; font-size:14px; }
+  .turn-order li + li::before { margin-right:4px; }
+  .practice-actions { gap:7px; font-size:14px; }
+  .practice-actions button { flex:auto; padding-inline:8px; }
+  .practice .practice-primary { flex-basis:100%; }
+  .sum-board { padding:10px 5px; font-size:14px; }
+  .sum-board > div > span { font-size:12px; }
+  #fission-hand { gap:7px; }
+  .practice .number-card { width:clamp(65px,20vw,82px); min-height:104px; }
+  .number-card small { font-size:10px; }
+  .number-card > span:first-child { font-size:16px; }
+}
 @media(max-width:800px) {
   .strategy-case { grid-template-columns:1fr; }
   .strategy-board { --tip-card:clamp(40px, 14vw, 82px); padding-block:16px; }

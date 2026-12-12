@@ -8,7 +8,9 @@
     <meta name="description" content="実物のカードを見て、はじめての一手を体験。えれめんトランプのカードと、ゲーム「えれめんと」の遊び方を紹介します。">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="style.css">
-    <script src="home.js" defer></script></head>
+    <script src="home.js" defer></script>
+    <script src="advanced.js" defer></script>
+  </head>
   <body><a href="#main" class="skip">本文へ移動</a>
     <header class="mast">
       <div class="wrap mast-in"><a class="brand" href="#top"><img src="favicon.svg" width="33" height="36" alt="">えれめんトランプ</a>
@@ -109,6 +111,12 @@
             <div class="specimen"><span class="notation" aria-hidden="true">u</span><img src="assets/cards/up-quark.webp" width="600" height="918" loading="lazy" alt="アップクォークの実物カード"></div>
             <div class="caption"><div><small>フェルミオン · ＋2</small><h3>アップクォーク</h3></div><span class="open-card" aria-hidden="true">↗</span></div>
           </a></li>
+          <li class="sample sample-3">
+            <a href="assets/cards/photon.webp" data-card data-note="右上の星を見てみよう。光子は電子やクォークといっしょに出せるボソンだよ。" aria-label="光子のカードを拡大">
+              <div class="specimen"><span class="notation" aria-hidden="true">γ</span><img src="assets/cards/photon.webp" width="600" height="918" loading="lazy" alt="光子の実物カード"></div>
+              <div class="caption"><div><small>ボソン · 同時出し</small><h3>光子</h3></div><span class="open-card" aria-hidden="true">↗</span></div>
+            </a>
+          </li>
         </ul>
       </section>
       <section id="play" class="play">
@@ -121,6 +129,8 @@
             <a href="#combo" hidden>同時出しクイズ</a>
             <a href="#particles">星の札の効果</a><a href="#finish">あがりと得点</a>
             <a href="#strategy">勝つためのヒント</a>
+            <a href="#bosons">ボソンの使い方</a>
+            <a href="#fission">上級ルール「核分裂」</a>
           </nav>
           <section class="chapter" id="setup"><h3>テーブルの準備をしよう</h3>
             <div class="setup-layout"><figure class="deck-photo"><img src="assets/cards/card-back.webp" width="600" height="918" loading="lazy" alt="山札はこの面を上にする"><figcaption>裏向きの山札</figcaption></figure>
@@ -203,13 +213,13 @@
             <div class="sequence"><figure class="rule-card"><img src="assets/cards/sodium.webp" width="600" height="918" loading="lazy" alt=""><figcaption>ナトリウム <b>Na</b></figcaption></figure><span>→</span><figure class="rule-card"><img src="assets/cards/potassium.webp" width="600" height="918" loading="lazy" alt=""><figcaption>カリウム <b>K</b></figcaption></figure><span>→</span><figure class="rule-card"><span class="model-card solid" aria-hidden="true"><small>模式図</small><strong>C</strong><small>No. 6</small></span><figcaption>炭素 <b>C</b></figcaption></figure></div></div>
             <p class="rule-tip">「同じ周期」や「どちらも気体」は1枚を場に出すときの条件。手札をまとめるときは、上の4つから選ぼう。</p></section>
           <section class="chapter" id="particles"><h3>星の札で、順番や引く枚数が変わる</h3>
-            <p>「フェルミオン」と書かれた<ruby>素粒子<rt>そりゅうし</rt></ruby>の札は、<strong>星の色</strong>を見て1枚ずつ出すよ。場の元素によって、出せる札の「<ruby>世代<rt>せだい</rt></ruby>」が決まるよ。</p>
+            <p>基本の遊び方では、「フェルミオン」と書かれた<ruby>素粒子<rt>そりゅうし</rt></ruby>の札は、<strong>星の色</strong>を見て1枚ずつ出すよ。場の元素によって、出せる札の「<ruby>世代<rt>せだい</rt></ruby>」が決まるよ。</p>
             <dl class="generations"><div><dt>金属元素</dt><dd>第一世代（例：鉄の上）</dd></div><div><dt>非金属元素</dt><dd>第二世代（例：ヘリウムの上）</dd></div><div><dt>ランタノイド・アクチノイド</dt><dd>第三世代（例：ウランの上）</dd></div></dl>
             <p>ランタノイドとアクチノイドは金属のなかまだけれど、ゲームでは第三世代と組にするよ。効果を使ったあと、次に札を出す人は、場のフェルミオンと<strong>同じ星の色</strong>の札を選べるよ。</p>
             <div class="effects"><article class="effect"><img src="assets/cards/electron-antineutrino.webp" width="600" height="918" loading="lazy" alt="反電子ニュートリノのカード。右上にSkip"><div><p class="effect-label">Skip</p><h4>ひとり飛ばす</h4><p>次の人の番を飛ばすよ。あお→みどり→ももの順なら、あおが出した次は、ももの番。</p></div></article><article class="effect"><img src="assets/cards/electron.webp" width="600" height="918" loading="lazy" alt="電子のカード。右上にReverse"><div><p class="effect-label">Reverse</p><h4>逆回りにする</h4><p>順番が反対向きになるよ。2人で遊ぶときはスキップと同じ。出した人にもう一度、番がくるよ。</p></div></article><article class="effect"><img src="assets/cards/up-quark.webp" width="600" height="918" loading="lazy" alt="アップクォークのカード。右上に＋2"><div><p class="effect-label">＋2</p><h4>次の人が2枚引く</h4><p>次の人は山札から2枚引くよ。ただし、同じ世代のクォークの＋2を持っていれば、代わりに1枚重ねて次の人に渡せるよ。</p></div></article></div><p class="rule-tip"><strong>＋2を重ねたら？</strong>　第一世代の＋2に、次の人が第一世代の＋2を重ねると、その次の人が引く枚数は4枚。さらに同じ世代を重ねれば6枚だよ。ちがう世代の＋2では重ね返せないよ。</p></section>
           <section class="chapter" id="finish"><h3>「エレメント！」と言ってあがろう</h3>
             <ol><li><strong>手札が残り1枚になったら</strong>「エレメント！」と言おう。言い忘れを指摘されたら山札から2枚引くよ。次の人が札を出すまでに誰も気づかなければ、その罰はなくなるよ。</li>
-            <li><strong>最後は元素であがろう。</strong>最初に手札を使い切った人がその回の勝者。条件に合う元素なら、まとめて出してあがってもいいよ。フェルミオンを最後の1枚に残すと、その札ではあがれないよ。</li>
+            <li><strong>最後は元素であがろう。</strong>最初に手札を使い切った人がその回の勝者。条件に合う元素なら、まとめて出してあがってもいいよ。素粒子の札ではあがれないよ。</li>
             <li><strong>5回の合計点で勝負。</strong>ほかの人の残った手札を数えて、勝者に足すよ。元素は1枚10点、素粒子は1枚50点。残りが合わせて元素2枚と素粒子1枚なら、勝者は70点！</li></ol>
             <details class="guide"><summary>山札がなくなったら？</summary><p>場のいちばん上の1枚を残して、その下の札をまぜよう。裏向きに積めば新しい山札のできあがり。</p></details>
             <details class="guide"><summary>だれも出せずに順番が一周したら？</summary><p>山札を1枚めくって、新しい場札にしよう。</p></details>
@@ -273,6 +283,86 @@
                 <p><strong>逆回り</strong>なら、もも → みどり → あお → 自分。途中で順番が変わらなければ、あおの番が先にくるね。</p>
               </details>
             </div>
+            <a href="#play" class="toc-back">遊び方の目次へ戻る ↑</a>
+          </section>
+          <section class="chapter advanced" id="bosons" aria-labelledby="bosons-title">
+            <h3 id="bosons-title">ボソンで、札の効果を組み合わせよう</h3>
+            <p>基本の遊びに慣れたら、ゲームを始める前に<strong>ボソンの札7枚</strong>もまぜてみよう。いつもは1枚ずつ出すフェルミオンを、いっしょに出せるようにする札があるよ。</p>
+            <div class="boson-example">
+              <div class="particle-row" aria-label="同時に出す3枚">
+                <figure><img src="assets/cards/photon.webp" width="600" height="918" loading="lazy" alt="光子。右上に赤と緑の星"><figcaption>光子</figcaption></figure>
+                <span aria-hidden="true">＋</span>
+                <figure><img src="assets/cards/electron.webp" width="600" height="918" loading="lazy" alt="電子の札"><figcaption>逆回り</figcaption></figure>
+                <span aria-hidden="true">＋</span>
+                <figure><img src="assets/cards/up-quark.webp" width="600" height="918" loading="lazy" alt="アップクォークの札"><figcaption>＋2</figcaption></figure>
+              </div>
+              <div>
+                <h4><ruby>光子<rt>こうし</rt></ruby>の右上にある星を見てみよう</h4>
+                <p>赤い星はクォーク、緑の星は電子のなかま。光子と電子なら逆回り。さらにクォークもいっしょに出すと、<strong>逆回りになって、さっきの人が2枚引く</strong>よ。</p>
+              </div>
+            </div>
+            <h4>どの札と出せる？　何が起きる？</h4>
+            <p>光子・グルーオン・W・Zは、右上の星の色で、組にできるフェルミオンがわかるよ。</p>
+            <dl class="boson-list">
+              <div><dt>光子</dt><dd>電子やクォークといっしょに出せるよ。電子の「逆回り」とクォークの「＋2」を組み合わせられるよ。</dd></div>
+              <div><dt>グルーオン</dt><dd><strong>クォークとだけ</strong>組めるよ。いっしょに出したクォークの＋2を消すよ。前から重なっていた＋2も全部消えて、だれも引かずに次の人の番になるよ。</dd></div>
+              <div><dt>W・Zボソン</dt><dd>どちらも電子、ニュートリノ、クォークを組み合わせられるよ。たとえばニュートリノで1人飛ばして、クォークでその先の人が2枚引くよ。</dd></div>
+              <div><dt>ヒッグス</dt><dd>どの札にもなれるよ。次の人が出せる<strong>族か周期</strong>も選べるよ。「次は1族！」と決めたら、NaやKが出せるね。</dd></div>
+              <div><dt><ruby>重力子<rt>じゅうりょくし</rt></ruby></dt><dd>どんな場札にも出せるよ。たまった＋2を消して、<strong>自分以外のみんなが2枚ずつ</strong>引くよ。次の人は重力子を置く前の札に合わせてね。</dd></div>
+            </dl>
+            <p class="rule-tip"><strong>いろいろな効果が重なったら</strong>　まず逆回りで向きを決めて、次にスキップで人を飛ばそう。最後に＋2を足すと、だれが何枚引くかがわかるよ。</p>
+            <section class="practice" id="boson-quiz" aria-labelledby="boson-heading" hidden>
+              <div class="practice-title"><h4 id="boson-heading" tabindex="-1">ボソンクイズ</h4><span id="boson-progress"></span></div>
+              <p>4人で遊んでいて、今はあなたの番。最初の順番はこうだよ。</p>
+              <ol class="turn-order" aria-label="初めの順番"><li>あなた</li><li>あお</li><li>みどり</li><li>もも</li></ol>
+              <p class="practice-question" id="boson-question"></p>
+              <div id="boson-options" role="group" aria-labelledby="boson-question"></div>
+              <p id="boson-reply" class="practice-reply" role="status" aria-atomic="true"></p>
+              <div class="practice-actions">
+                <button id="boson-back" type="button">前の問題</button>
+                <button id="boson-hint" type="button">ヒント</button>
+                <button id="boson-next" type="button" class="practice-primary" hidden>次の問題へ →</button>
+              </div>
+            </section>
+            <details class="guide extra-example">
+              <summary>腕だめし　6枚をいっしょに出したら？</summary>
+              <p>あなた → あお → みどり → ももの順。あなたがWボソンと電子2枚、ニュートリノ1枚、クォーク2枚を出したよ。</p>
+              <p>逆回りを2回すると元の向き。あおを1人飛ばし、＋2が2枚だから、<strong>みどりが4枚</strong>引くよ。</p>
+            </details>
+            <a href="#play" class="toc-back">遊び方の目次へ戻る ↑</a>
+          </section>
+          <section class="chapter advanced" id="fission" aria-labelledby="fission-title">
+            <h3 id="fission-title">上級ルール「<ruby>核分裂<rt>かくぶんれつ</rt></ruby>」</h3>
+            <p>場札に<strong>「☢」の印</strong>があるときだけ、特別な足し算で元素をまとめて出せるよ。この印がついた元素を<ruby>放射性元素<rt>ほうしゃせいげんそ</rt></ruby>というよ。</p>
+            <ol>
+              <li>場札の<ruby>原子番号<rt>げんしばんごう</rt></ruby>を見よう。元素記号の左上にある数字だよ。ギザギザや五角形の中の数字と見分けよう。</li>
+              <li>手札から元素を2枚以上選ぼう。番号の合計が場札の番号とぴったり同じなら、<strong>「核分裂！」</strong>と言ってまとめて出せるよ。</li>
+              <li>いちばん上に置いた札にも☢の印があれば、<strong>同じ番でもう一度</strong>、その番号を目指して続けられるよ。</li>
+            </ol>
+            <p class="rule-tip"><strong>足し算の例</strong>　場札が☢の印のあるU（92）なら、Mg（12）とHg（80）で、12 ＋ 80 ＝ 92。どちらも印がないので、ここでおしまい。次は、印のある札を手札から出す場合を試そう。</p>
+            <section class="practice" id="fission-quiz" aria-labelledby="fission-heading" hidden>
+              <div class="practice-title"><h4 id="fission-heading" tabindex="-1">核分裂を2回つなげよう</h4><span id="fission-progress"></span></div>
+              <p>下に置く札から順に選んでね。最後に選んだ札がいちばん上になるよ。</p>
+              <div class="sum-board">
+                <div><span>場札</span><div id="fission-field"></div></div>
+                <div><span>選んだ順（下から上）</span><p id="fission-order"></p><p id="fission-sum"></p></div>
+              </div>
+              <h5>あなたの手札 <span>（模式図）</span></h5>
+              <div id="fission-hand"></div>
+              <p id="fission-reply" class="practice-reply" role="status" aria-atomic="true"></p>
+              <div class="practice-actions">
+                <button type="button" id="fission-undo">1枚もどす</button>
+                <button type="button" id="fission-hint">ヒント</button>
+                <button type="button" id="fission-reset">最初から</button>
+                <button type="button" class="practice-primary" id="fission-play">核分裂！</button>
+              </div>
+            </section>
+            <details class="guide extra-example">
+              <summary>置く順番と、2回目の答えを見る</summary>
+              <p><strong>1回目　Ni（28）→ Po（84）</strong>。合計は112。逆の順でも1回目は成功するけれど、Niには印がないからそこで終わるよ。</p>
+              <p><strong>2回目　Ne（10）＋ Ca（20）＋ Xe（54）＝ 84</strong>。Poを上に置くと、この3枚を続けて出せるよ。これで手札を5枚使い切れたね。</p>
+            </details>
+            <p class="science-note">この足し算はゲームの約束だよ。本物の原子核がどんな組に分かれるかは、原子番号の足し算だけでは決まらないよ。</p>
             <a href="#play" class="toc-back">遊び方の目次へ戻る ↑</a>
           </section>
           <a class="rule-link" href="https://www.kagakudojin.co.jp/files/99994/2017element.pdf"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5c3-1 6-1 9 1 3-2 6-2 9-1v13c-3-1-6-1-9 1-3-2-6-2-9-1zM12 7v12"/></svg> 市販2.0のルールブック（化学同人・PDF） <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6m-9 0h9v9"/></svg></a>
