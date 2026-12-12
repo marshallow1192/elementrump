@@ -831,6 +831,73 @@ dialog::backdrop {
 .chapter .guide { margin:0; border-top:1px solid #cbd6cc; }
 .chapter .guide p { padding-bottom:12px; }
 .toc-back { margin:12px 0 0; }
+.strategy-case {
+  display:grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items:start;
+  gap:clamp(18px, 3vw, 38px);
+  margin:24px 0;
+}
+.strategy-board {
+  --tip-card:clamp(54px, 6.2vw, 88px);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:clamp(12px, 1.6vw, 24px);
+  background-color:#17394e;
+  background-image:radial-gradient(#ffffff15 1px,transparent 1px);
+  background-size:15px 15px;
+  border-radius:12px;
+  color:#fdf9eb;
+  padding:26px 6px;
+  font-weight:700;
+  text-align:center;
+}
+.strategy-board figure { margin:0; }
+.strategy-board img {
+  width:var(--tip-card);
+  height:auto;
+  display:block;
+  margin:8px auto;
+  border-radius:5px;
+  box-shadow:0 3px 6px #091d305e;
+}
+.strategy-hand {
+  display:grid;
+  grid-template-columns:repeat(3,auto);
+  column-gap:clamp(5px, .7vw, 12px);
+  padding-left:clamp(12px, 1.6vw, 24px);
+  border-left:1px solid #88a8b5;
+}
+.strategy-hand p { grid-column:1 / -1; }
+.strategy-board > figure > figcaption,.strategy-hand p {
+  color:#ffe49b;
+  font-size:14px;
+}
+.strategy summary {
+  font-weight:700;
+  cursor:pointer;
+  line-height:1.6;
+  padding:14px 0;
+}
+.strategy summary:hover,.strategy-notes a { color:#1a6356; }
+.strategy summary:focus-visible { outline:3px solid #cb6411; outline-offset:3px; }
+.strategy details { border-top:1px solid #cbd6cc; }
+.strategy details[open] { padding-bottom:14px; }
+.strategy details p + p { margin-top:8px; }
+.strategy-options > p { margin:6px 0 14px; }
+.strategy-options details {
+  border:none;
+  border-radius:8px;
+  background:#edf2ea;
+  margin-top:8px;
+  padding-inline:14px;
+}
+.strategy-notes a { display:inline-block; text-decoration:underline; padding:8px 0; }
+@media(max-width:800px) {
+  .strategy-case { grid-template-columns:1fr; }
+  .strategy-board { --tip-card:clamp(40px, 14vw, 82px); padding-block:16px; }
+}
 .combo {
   --card-width:clamp(54px,6.1vw,78px);
   background:#17354a;
