@@ -116,7 +116,11 @@
           <p class="overline"><i></i>HOW TO PLAY</p>
 <h2>「えれめんと」のあそびかた</h2>
           <p class="intro">手札をいちばん早く使い切った人が勝ち。まずは場にある札と、自分の札を見くらべてみよう。</p>
-          <nav class="rule-nav" aria-label="遊び方の目次"><a href="#setup">準備</a><a href="#single">1枚出す</a><a href="#multi">まとめて出す</a><a href="#particles">星の札の効果</a><a href="#finish">あがりと得点</a></nav>
+          <nav class="rule-nav" aria-label="遊び方の目次">
+            <a href="#setup">準備</a><a href="#single">1枚出す</a><a href="#multi">まとめて出す</a>
+            <a href="#combo" hidden>同時出しクイズ</a>
+            <a href="#particles">星の札の効果</a><a href="#finish">あがりと得点</a>
+          </nav>
           <section class="chapter" id="setup"><h3>テーブルの準備をしよう</h3>
             <div class="setup-layout"><figure class="deck-photo"><img src="assets/cards/card-back.webp" width="600" height="918" loading="lazy" alt="山札はこの面を上にする"><figcaption>裏向きの山札</figcaption></figure>
             <ol><li>元素の札118枚と、フェルミオンと書かれた素粒子の札24枚をまぜよう。2〜10人で遊べるよ。点数を書く紙とえんぴつも用意しよう。</li>
@@ -163,6 +167,37 @@
             <tr><th scope="row">記号の頭文字が同じ</th><td><b>Na → Ne</b><br>どちらもNから始まるよ。</td></tr>
             <tr><th scope="row">記号がすべて1文字</th><td><b>K → C</b><br>どちらも1文字だね。</td></tr>
             </tbody></table></div>
+            <section class="combo" id="combo" aria-labelledby="combo-title" hidden>
+              <div class="combo-heading">
+                <h4 id="combo-title" tabindex="-1">同時出しに挑戦！</h4>
+                <span id="combo-count"></span>
+              </div>
+              <p id="combo-task"></p>
+              <div class="combo-table">
+                <div class="combo-board">
+                  <div>
+                    <h5>場札</h5>
+                    <div id="combo-field"></div>
+                  </div>
+                  <span class="combo-arrow" aria-hidden="true">→</span>
+                  <div>
+                    <h5>出す順番</h5>
+                    <ol id="combo-order"></ol>
+                  </div>
+                </div>
+                <div class="combo-hand-area">
+                  <h5>あなたの手札</h5>
+                  <div id="combo-hand"></div>
+                </div>
+              </div>
+              <p id="combo-message" role="status" aria-atomic="true"></p>
+              <div class="combo-tools">
+                <button type="button" id="combo-hint">ヒント</button>
+                <button type="button" id="combo-undo">1枚もどす</button>
+                <button type="button" id="combo-reset">やり直す</button>
+                <button type="button" id="combo-next" hidden>次の問題へ →</button>
+              </div>
+            </section>
             <div class="worked"><div><h4>置く順番も大事！</h4><p>場札がNaなら、Kを先に置いて、その上にCを重ねられるよ。KはNaと同じ族で、手札のK・Cはどちらも1文字。逆にCを先にすると、CはNaに合わないよ。</p></div>
             <div class="sequence"><figure class="rule-card"><img src="assets/cards/sodium.webp" width="600" height="918" loading="lazy" alt=""><figcaption>ナトリウム <b>Na</b></figcaption></figure><span>→</span><figure class="rule-card"><img src="assets/cards/potassium.webp" width="600" height="918" loading="lazy" alt=""><figcaption>カリウム <b>K</b></figcaption></figure><span>→</span><figure class="rule-card"><span class="model-card solid" aria-hidden="true"><small>模式図</small><strong>C</strong><small>No. 6</small></span><figcaption>炭素 <b>C</b></figcaption></figure></div></div>
             <p class="rule-tip">「同じ周期」や「どちらも気体」は1枚を場に出すときの条件。手札をまとめるときは、上の4つから選ぼう。</p></section>
